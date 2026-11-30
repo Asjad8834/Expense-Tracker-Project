@@ -1,0 +1,386 @@
+/* =========================
+   AUTH CONTAINER
+========================= */
+
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 24px;
+  box-sizing: border-box;
+
+  background:
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(245, 158, 11, 0.08),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 80% 80%,
+      rgba(249, 115, 22, 0.07),
+      transparent 35%
+    ),
+    #0b0f19;
+
+  color: #ffffff;
+}
+
+
+/* =========================
+   AUTH CARD
+========================= */
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 42px;
+
+  box-sizing: border-box;
+
+  background: rgba(17, 24, 39, 0.92);
+
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.45),
+    0 0 40px rgba(245, 158, 11, 0.04);
+
+  backdrop-filter: blur(12px);
+
+  animation: cardAppear 0.5s ease;
+}
+
+
+/* =========================
+   CARD ANIMATION
+========================= */
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.login-box h1 {
+  margin: 0;
+
+  text-align: center;
+
+  font-size: 34px;
+  font-weight: 700;
+
+  letter-spacing: -0.5px;
+
+  color: #ffffff;
+}
+
+
+/* =========================
+   SUBTITLE
+========================= */
+
+.auth-subtitle {
+  margin: 10px 0 34px;
+
+  text-align: center;
+
+  font-size: 15px;
+
+  color: #9ca3af;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.login-box form {
+  display: flex;
+  flex-direction: column;
+
+  gap: 22px;
+}
+
+
+/* =========================
+   INPUT GROUP
+========================= */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+}
+
+
+/* =========================
+   LABEL
+========================= */
+
+.login-box label {
+  font-size: 13px;
+
+  font-weight: 600;
+
+  color: #d1d5db;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.login-box input {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 15px;
+
+  border-radius: 10px;
+
+  border: 1px solid #374151;
+
+  outline: none;
+
+  background: #111827;
+
+  color: #ffffff;
+
+  font-size: 15px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+
+.login-box input::placeholder {
+  color: #6b7280;
+}
+
+
+.login-box input:hover {
+  border-color: #4b5563;
+}
+
+
+.login-box input:focus {
+  background: #151e2e;
+
+  border-color: #f59e0b;
+
+  box-shadow:
+    0 0 0 3px rgba(245, 158, 11, 0.12);
+}
+
+
+/* =========================
+   ERROR MESSAGE
+========================= */
+
+.error-message {
+  margin: -5px 0 0;
+
+  padding: 11px 13px;
+
+  border-radius: 9px;
+
+  border: 1px solid rgba(239, 68, 68, 0.25);
+
+  background: rgba(239, 68, 68, 0.08);
+
+  color: #fca5a5;
+
+  font-size: 13px;
+}
+
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+
+.primary-button {
+  width: 100%;
+
+  margin-top: 4px;
+
+  padding: 14px 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: linear-gradient(
+    135deg,
+    #f59e0b,
+    #f97316
+  );
+
+  color: #111827;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    opacity 0.2s ease;
+}
+
+
+.primary-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 10px 30px rgba(245, 158, 11, 0.25);
+}
+
+
+.primary-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+
+.primary-button:disabled {
+  opacity: 0.6;
+
+  cursor: not-allowed;
+}
+
+
+/* =========================
+   ACCOUNT SWITCH
+========================= */
+
+.auth-switch {
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  gap: 6px;
+
+  margin-top: 25px;
+
+  font-size: 13px;
+
+  color: #9ca3af;
+}
+
+
+/* =========================
+   TEXT BUTTON
+========================= */
+
+.text-button {
+  width: auto !important;
+
+  margin: 0 !important;
+
+  padding: 0 !important;
+
+  border: none !important;
+
+  background: transparent !important;
+
+  color: #f59e0b !important;
+
+  font-size: 13px !important;
+
+  font-weight: 600 !important;
+
+  cursor: pointer;
+
+  box-shadow: none !important;
+
+  transition:
+    color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+
+.text-button:hover {
+  color: #fbbf24 !important;
+
+  opacity: 1;
+
+  transform: none !important;
+}
+
+
+.text-button:active {
+  transform: none !important;
+}
+
+
+/* =========================
+   SUCCESS EMAIL
+========================= */
+
+.success-email {
+  margin: -24px 0 28px;
+
+  text-align: center;
+
+  font-size: 14px;
+
+  color: #9ca3af;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-box {
+    padding: 32px 24px;
+
+    border-radius: 16px;
+  }
+
+  .login-box h1 {
+    font-size: 30px;
+  }
+
+  .auth-subtitle {
+    margin-bottom: 30px;
+  }
+
+  .auth-switch {
+    font-size: 12px;
+  }
+
+  .text-button {
+    font-size: 12px !important;
+  }
+}

@@ -1,6 +1,7 @@
 import express from "express";
 import authController from "../controllers/auth.controller.js";
 import rateLimit from "../middlewares/rateLimit.middleware.js";
+import authMiddleware from "../middlewares/auth.middleware.js";
 
 const authRouter = express.Router();
 
@@ -26,6 +27,14 @@ authRouter.post("/login", rateLimit.loginRateLimiter, authController.loginUser )
  * @access Public
  */
 authRouter.post("/logout", authController.logoutUser );
+
+
+/**
+ * @route GET /api/auth/me
+ * @description Get the currently authenticated user
+ * @access Private
+ */
+authRouter.get("/me", authMiddleware.authUser, authController.getCurrentUser );
 
 
 
