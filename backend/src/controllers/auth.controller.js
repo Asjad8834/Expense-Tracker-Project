@@ -190,6 +190,7 @@ async function logoutUser(req, res){
  * @description Get the currently authenticated user
  * @access Private
  */
+
 async function getCurrentUser(req, res) {
   try {
 
@@ -208,7 +209,8 @@ async function getCurrentUser(req, res) {
         id: user._id,
         name: user.name,
         email: user.email,
-        role: user.role
+        role: user.role,
+        profilePhoto: user.profilePhoto || null
       }
     });
 
@@ -221,6 +223,7 @@ async function getCurrentUser(req, res) {
     });
   }
 }
+
 
 
 
