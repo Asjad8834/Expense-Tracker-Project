@@ -6,6 +6,8 @@ import "../styles/Dashboard.css";
 import { getSubscriptions } from "../api/subscriptionApi";
 import { getExpenses } from "../api/expenseApi";
 
+import ProfilePhoto from "../components/ProfilePhoto";
+
 import {
   PieChart,
   Pie,
@@ -275,14 +277,22 @@ function Dashboard() {
           <div className="user-section">
 
             <span className="user-name">
-              { user?.name || user }
+                {user?.name}
             </span>
 
-            <button className="logout-button" onClick={ handleLogout }>
-              Logout
+            <ProfilePhoto
+                user={user}
+                setUser={setUser}
+            />
+
+            <button
+                className="logout-button"
+                onClick={handleLogout}
+            >
+                Logout
             </button>
 
-          </div>
+        </div>
 
         </header>
 
